@@ -9,7 +9,7 @@
     "dev": "tsc --watch",
     "start": "node dist/server.js",
     "lint": "eslint src/",
-    "test": "jest"
+    "test": "vitest run"
   },
   "dependencies": {
     "express": "^4.19.0",
@@ -23,8 +23,7 @@
     "@types/uuid": "^9.0.0",
     "typescript": "^5.4.0",
     "eslint": "^8.57.0",
-    "jest": "^29.7.0",
-    "@types/jest": "^29.5.0"
+    "vitest": "^2.0.0"
   },
   "keywords": ["feature-flags", "feature-toggle", "rollout", "a-b-testing", "sdk"],
   "license": "MIT"
