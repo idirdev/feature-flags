@@ -7,7 +7,7 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
-    "start": "node dist/server.js",
+    "start": "node dist/index.js",
     "lint": "eslint src/",
     "test": "vitest run"
   },

@@ -20,6 +20,8 @@ export type {
   AuditLog,
   FlagValue,
   Operator,
+  EvaluationResult,
+  EvaluationReason,
 } from "./types";
 
 // Quick start: create and run the server
