@@ -177,3 +177,35 @@ Run A/B/n tests with weighted variant distribution:
 ## License
 
 MIT
+
+---
+
+## 🇫🇷 Documentation en français
+
+### Description
+`feature-flags` est un service complet de gestion des feature flags avec un moteur de règles, des déploiements progressifs par pourcentage, des tests A/B avec variantes, un journal d'audit et un SDK client. Il expose une API REST et supporte 16 opérateurs de ciblage utilisateur.
+
+### Installation
+```bash
+npm install
+npm run build
+npm start
+```
+
+Le serveur démarre sur le port 3000 par défaut.
+
+### Utilisation
+```typescript
+import { FeatureFlagSDK } from 'feature-flags';
+
+const sdk = new FeatureFlagSDK({
+  apiUrl: 'http://localhost:3000/api',
+  pollingIntervalMs: 30000,
+  defaultContext: { environment: 'production' },
+});
+
+await sdk.init();
+const enabled = await sdk.isEnabled('nouveau-checkout', { userId: 'user-123' });
+```
+
+Consultez la documentation anglaise ci-dessus pour la référence complète de l'API REST, les stratégies de déploiement et les opérateurs du moteur de règles.
